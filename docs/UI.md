@@ -55,9 +55,11 @@ v0.7.0 已下載，重新啟動後完成更新                        [立即重
 │                                                     │
 │ 版本說明 · 原始碼 · 回報問題 · 授權 AGPL-3.0           │
 ├─────────────────────────────────────────────────────┤
-│ 作者的其他專案                                        │
+│ 作者的其他專案                            查看全部 → │
 │ [封面] zing-explore        [封面] Zoo Downloader     │
-│        一句話介紹                 一句話介紹           │
+│        一句話介紹（放不下        一句話介紹           │
+│        就換行）                  Windows · macOS     │
+│        Windows                                       │
 └─────────────────────────────────────────────────────┘
 ```
 
@@ -71,6 +73,9 @@ v0.7.0 已下載，重新啟動後完成更新                        [立即重
 
 - 「版本說明」連到 `https://github.com/zoosewu/<repo>/releases`，「回報問題」連到 `/issues`。
 - 「作者的其他專案」依 apex-code 的 API 指引實作：<https://github.com/zoosewu/apex-code/blob/main/docs/API.md>。讀取失敗時整個區塊不顯示。
+  - 每張卡片：封面、名稱、介紹（`tagline`）、可執行的平台（`platforms`）。
+  - 介紹放不下就換行，**不要用「…」截斷**。
+  - 標題列右側放「查看全部」，開啟 <https://zoosewu.github.io/apex-code/>。
 - Docker 專案的「關於」放在管理頁，「更新」改為顯示更新指令（見 UPDATE.md 第 7 節）。
 
 ## 3. 用詞
@@ -104,6 +109,7 @@ v0.7.0 已下載，重新啟動後完成更新                        [立即重
 | `about.issues` | 回報問題 | Report a problem | 問題を報告 |
 | `about.license` | 授權 {license} | License: {license} | ライセンス：{license} |
 | `about.otherProjects` | 作者的其他專案 | More by the author | 作者のほかのプロジェクト |
+| `about.allProjects` | 查看全部 | See all | すべて見る |
 | `update.docker.command` | 在伺服器上執行以下指令更新 | Run this on the server to update | サーバーで次のコマンドを実行して更新します |
 
 鍵名供參考，各 app 照自己的翻譯檔格式命名。

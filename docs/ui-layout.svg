@@ -128,21 +128,29 @@
   <text class="link" x="456" y="1012">授權 AGPL-3.0</text>
   <line class="line" x1="236" y1="1036" x2="780" y2="1036"/>
   <text class="t" x="236" y="1068" font-weight="700">作者的其他專案</text>
-  <!-- cards -->
+  <text class="link" x="780" y="1068" text-anchor="end">查看全部 →</text>
+  <!-- cards：名稱、介紹（放不下就換行，不截斷）、平台 -->
   <g>
-    <rect class="ph" x="236" y="1084" width="80" height="50" rx="4"/><text class="mut" x="276" y="1113" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="326" y="1102" font-weight="700">zing-explore</text>
-    <text class="mut" x="326" y="1124">一句話介紹</text>
-    <rect class="ph" x="512" y="1084" width="80" height="50" rx="4"/><text class="mut" x="552" y="1113" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="602" y="1102" font-weight="700">Zoo Downloader</text>
-    <text class="mut" x="602" y="1124">一句話介紹</text>
-    <rect class="ph" x="236" y="1150" width="80" height="50" rx="4"/><text class="mut" x="276" y="1179" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="326" y="1168" font-weight="700">waypoint</text>
-    <text class="mut" x="326" y="1190">一句話介紹</text>
-    <rect class="ph" x="512" y="1150" width="80" height="50" rx="4"/><text class="mut" x="552" y="1179" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="602" y="1168" font-weight="700">z-overlay</text>
-    <text class="mut" x="602" y="1190">一句話介紹</text>
-    <text class="mut" x="236" y="1232">…（照 API 的順序，不列出自己；點卡片開啟 repo）</text>
+    <rect class="ph" x="236" y="1080" width="64" height="64" rx="4"/><text class="mut" x="268" y="1117" text-anchor="middle" font-size="12">截圖</text>
+    <text class="t" x="310" y="1094" font-weight="700">zing-explore</text>
+    <text class="t" x="310" y="1115" font-size="13">輕量、快速、可自訂的</text>
+    <text class="t" x="310" y="1134" font-size="13">Windows 11 檔案總管</text>
+    <text class="mut" x="310" y="1155" font-size="11">Windows</text>
+    <rect class="ph" x="508" y="1080" width="64" height="64" rx="4"/><text class="mut" x="540" y="1117" text-anchor="middle" font-size="12">截圖</text>
+    <text class="t" x="582" y="1094" font-weight="700">Zoo Downloader</text>
+    <text class="t" x="582" y="1115" font-size="13">多執行緒下載管理器，搭配瀏</text>
+    <text class="t" x="582" y="1134" font-size="13">覽器擴充與站點模組</text>
+    <text class="mut" x="582" y="1155" font-size="11">Windows · macOS · Linux · 瀏覽器</text>
+    <rect class="ph" x="236" y="1178" width="64" height="64" rx="4"/><text class="mut" x="268" y="1215" text-anchor="middle" font-size="12">截圖</text>
+    <text class="t" x="310" y="1192" font-weight="700">Waypoint</text>
+    <text class="t" x="310" y="1213" font-size="13">跨平台浮動筆記，依應用程式</text>
+    <text class="t" x="310" y="1232" font-size="13">自動切換</text>
+    <text class="mut" x="310" y="1253" font-size="11">Windows · macOS · Linux</text>
+    <rect class="ph" x="508" y="1178" width="64" height="64" rx="4"/><text class="mut" x="540" y="1215" text-anchor="middle" font-size="12">截圖</text>
+    <text class="t" x="582" y="1192" font-weight="700">動物園輸入法 zoo-type</text>
+    <text class="t" x="582" y="1213" font-size="13">大千排列的繁體注音輸入法</text>
+    <text class="mut" x="582" y="1234" font-size="11">Windows · macOS</text>
+    <text class="mut" x="236" y="1284">…（照 API 的順序，不列出自己；點卡片開啟 repo）</text>
   </g>
   <!-- markers -->
   <circle class="num" cx="220" cy="866" r="10"/><text class="numt" x="220" y="870" text-anchor="middle">A</text>
@@ -167,7 +175,10 @@
     <circle class="num" cx="10" cy="292" r="10"/><text class="numt" x="10" y="296" text-anchor="middle">D</text>
     <text class="noteb" x="28" y="297">作者的其他專案</text>
     <text class="note" x="28" y="319">資料來自 apex-code API（docs/API.md）</text>
-    <text class="note" x="28" y="341">讀取失敗時整個區塊不顯示</text>
+    <text class="note" x="28" y="341">每張卡片：名稱、介紹、可執行的平台</text>
+    <text class="note" x="28" y="363">介紹放不下就換行，不要用「…」截斷</text>
+    <text class="note" x="28" y="385">「查看全部」開啟 apex-code 網站</text>
+    <text class="note" x="28" y="407">讀取失敗時整個區塊不顯示</text>
   </g>
 
   <!-- ============ 4. 托盤 ============ -->
