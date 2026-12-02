@@ -132,7 +132,7 @@
   <!-- cards：名稱、介紹（放不下就換行，不截斷）、平台 -->
   <g>
     <rect class="ph" x="236" y="1080" width="64" height="64" rx="4"/><text class="mut" x="268" y="1117" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="310" y="1094" font-weight="700">zing-explore</text>
+    <text class="t" x="310" y="1094" font-weight="700">Zing Explore</text>
     <text class="t" x="310" y="1115" font-size="13">輕量、快速、可自訂的</text>
     <text class="t" x="310" y="1134" font-size="13">Windows 11 檔案總管</text>
     <text class="mut" x="310" y="1155" font-size="11">Windows</text>
@@ -147,7 +147,7 @@
     <text class="t" x="310" y="1232" font-size="13">自動切換</text>
     <text class="mut" x="310" y="1253" font-size="11">Windows · macOS · Linux</text>
     <rect class="ph" x="508" y="1178" width="64" height="64" rx="4"/><text class="mut" x="540" y="1215" text-anchor="middle" font-size="12">截圖</text>
-    <text class="t" x="582" y="1192" font-weight="700">動物園輸入法 zoo-type</text>
+    <text class="t" x="582" y="1192" font-weight="700">Zoo Type</text>
     <text class="t" x="582" y="1213" font-size="13">大千排列的繁體注音輸入法</text>
     <text class="mut" x="582" y="1234" font-size="11">Windows · macOS</text>
     <text class="mut" x="236" y="1284">…（照 API 的順序，不列出自己；點卡片開啟 repo）</text>

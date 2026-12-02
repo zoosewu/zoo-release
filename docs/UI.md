@@ -42,6 +42,8 @@ v0.7.0 已下載，重新啟動後完成更新                        [立即重
 
 ## 2. 「關於」頁
 
+**App 名稱**（「關於」頁、視窗標題、托盤提示、README 的主標題、安裝程式顯示的名稱）一律用一般英文：每個字首字大寫、空格分隔，例如 `Zoo Downloader`、`Zing Explore`。不用 camelCase（`zKaraver`）、kebab-case（`z-overlay`）或中文；要跟 apex-code API 的 `name` 一致。repo 名稱、執行檔名、套件名不用改。
+
 放在設定的最後一頁。所有 app 同樣的順序：
 
 ```
@@ -56,7 +58,7 @@ v0.7.0 已下載，重新啟動後完成更新                        [立即重
 │ 版本說明 · 原始碼 · 回報問題 · 授權 AGPL-3.0           │
 ├─────────────────────────────────────────────────────┤
 │ 作者的其他專案                            查看全部 → │
-│ [封面] zing-explore        [封面] Zoo Downloader     │
+│ [封面] Zing Explore        [封面] Zoo Downloader     │
 │        一句話介紹（放不下        一句話介紹           │
 │        就換行）                  Windows · macOS     │
 │        Windows                                       │
